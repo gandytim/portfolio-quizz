@@ -1,0 +1,74 @@
+{
+  "title": "Quiz Informatique et Tech",
+  "minimum_score": 5,
+  "success_message": "Bravo ! Vous êtes un(e) pro du numérique !",
+  "failure_message": "Dommage... Il faut rester à jour dans le monde de la tech !",
+  "questions": [
+    {
+      "question": "Quel est le langage de programmation le plus souvent utilisé pour le développement web côté client ?",
+      "choices": [
+        "JavaScript",
+        "Python",
+        "Java",
+        "C++"
+      ],
+      "correct_answer": "JavaScript"
+    },
+    {
+      "question": "Qui est considéré comme le co-fondateur d'Apple, avec Steve Jobs ?",
+      "choices": [
+        "Steve Wozniak",
+        "Bill Gates",
+        "Elon Musk"
+      ],
+      "correct_answer": "Steve Wozniak"
+    },
+    {
+      "question": "Quel est le nom du système d'exploitation de Google pour les appareils mobiles ?",
+      "choices": [
+        "iOS",
+        "Android"
+      ],
+      "correct_answer": "Android"
+    },
+    {
+      "question": "Combien de bits y a-t-il dans un octet ?",
+      "choices": [
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "correct_answer": "8"
+    },
+    {
+      "question": "Quelle est l'extension de fichier standard pour les feuilles de style en cascade ?",
+      "choices": [
+        ".css",
+        ".html",
+        ".js",
+        ".txt"
+      ],
+      "correct_answer": ".css"
+    },
+    {
+      "question": "Quel est le nom de l'entreprise derrière le framework Vue.js ?",
+      "choices": [
+        "Meta",
+        "Google",
+        "Evan You",
+        "Mozilla"
+      ],
+      "correct_answer": "Evan You"
+    },
+    {
+      "question": "Quelle entreprise a développé le langage de programmation Java ?",
+      "choices": [
+        "Microsoft",
+        "Oracle",
+        "Apple"
+      ],
+      "correct_answer": "Oracle"
+    }
+  ]
+}
